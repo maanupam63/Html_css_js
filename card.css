@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    @import url(<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+</style>);
+}
+body{
+    background-color: #E5DEFF;
+
+}
+.card{
+    width: 400px;
+    background-color: white;
+
+}
+.icons{
+    color: red;
+    font-size: 4px;
+}

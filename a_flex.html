@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facebook Login - Pure Flex</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f0f2f5;
+    }
+
+    /* Main container */
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 50px;
+      width: 980px;
+    }
+
+    /* Left side */
+    .left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      flex: 1;
+    }
+
+    .left h1 {
+      color: #1877f2;
+      font-size: 60px;
+    }
+
+    .left p {
+      font-size: 28px;
+      color: #1c1e21;
+    }
+
+    /* Card - pure flex column */
+    .card {
+      display: flex;
+      flex-direction: column;
+      flex: 0.8;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1), 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    /* Input fields - using height instead of padding */
+    .card input {
+      height: 52px;
+      border: 1px solid #dddfe2;
+      border-radius: 6px;
+      font-size: 17px;
+      background: white;
+    }
+
+    /* Login button */
+    .login-btn {
+      height: 48px;
+      background: #1877f2;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Forgot password */
+    .forgot {
+      display: flex;
+      justify-content: center;
+    }
+
+    .forgot a {
+      color: #1877f2;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    /* Create button */
+    .create-btn {
+      height: 48px;
+      background: #42b72a;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Bottom text */
+    .bottom {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: #8a8d91;
+    }
+
+    .bottom a {
+      color: #1c1e21;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* SPACING - using gap only (no margin/padding) */
+    .card {
+      gap: 12px;
+    }
+
+    /* Mobile view */
+    @media (max-width: 900px) {
+      .container {
+        flex-direction: column;
+        width: 90%;
+        gap: 30px;
+      }
+      
+      .left {
+        align-items: center;
+        text-align: center;
+      }
+      
+      .left h1 {
+        font-size: 50px;
+      }
+      
+      .left p {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left side -->
+    <div class="left">
+      <h1>facebook</h1>
+      <p>Facebook helps you connect and share with the people in your life.</p>
+    </div>
+
+    <!-- Card - pure flex with gap -->
+    <div class="card">
+      <input type="text" placeholder="Email address or phone number">
+      <input type="password" placeholder="Password">
+      <button class="login-btn">Log in</button>
+      <div class="forgot">
+        <a href="#">Forgotten password?</a>
+      </div>
+      <button class="create-btn">Create new account</button>
+      <div class="bottom">
+        <span>Create a Page</span>
+        <a href="#">for a celebrity, brand or business.</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

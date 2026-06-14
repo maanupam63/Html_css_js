@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>facebook</title>
+  <style>
+    
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+      body{
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: white;
+        }
+        
+    .container{
+      display: flex;
+      width: auto;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+    .facebook{
+      display: flex;
+      justify-content: center;
+      /* align-items: center; */
+      flex: 1;
+      flex-direction: column;
+       /* align-items: center; */
+      text-align: center;
+      
+    }
+    .facebook h1{
+        color: #1877f2;
+        font-size: 60px;
+      }
+      .facebook p{
+        color: black;
+        font-size: 20px;
+      }
+
+    .card{
+   
+      display: flex;
+      flex-direction: column;
+     justify-content: center;
+      /* align-items: center; */
+      background-color: white;
+      border-radius: 8px;
+      padding: 16PX;
+  
+      gap: 12px;
+  
+       box-shadow: 0 2px 4px rgba(0,0,0,0.1), 0 8px 16px rgba(0,0,0,0.1);
+      /* width:100vh;
+      border: 1px;
+      border-radius: 12px;
+      border-color:; */
+
+    }
+     .card input{
+      padding: 10px;
+            background: white;
+            border: 1px solid black;
+            border-radius: 7px;
+            /* background-color: white; */
+            
+        }
+     .btn_log{
+      /* height: 48px; */
+      background:#1877f2;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      padding: 10px;
+      
+     }
+  
+   
+     .facebook h1{
+      font-size: 50px;
+    
+     } 
+     .facebook p{
+      font-size: 12px;
+     }
+     .forgate{
+      display: flex;
+      justify-content: center;
+     }
+     .foragete a{
+      color: #1877f2;
+      text-decoration: none;
+      font-size: 14px;
+     }
+     .create_btn{
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-size: 14px;
+      color: white;
+      background-color: #42b72a;
+      border: none;
+      font-weight: bold;
+      border-radius: 6px;
+      gap: 2px;
+     }
+     .bottom{
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: #8a8d91;
+     }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="facebook">
+ <h1>Facebook</h1>
+ <p>Facebook helps you connect and share with the people in your life</p>
+    </div>
+    <div class="card">
+
+        <input type="text" placeholder="email address or phone number">
+      
+         
+        <input type="password"placeholder="password">
+    
+        
+        <button class="btn_log">Log in</button>
+      
+      <div class="forgate">
+      <a href="#">Forgotten password?</a>
+      
+      </div>
+      <button class="create_btn">create new account</button>
+
+      <div class="bottom">
+        <span>Create a Page</span>
+        <a href="#">for a celebrity, brand or business.</a>
+       
+      
+    </div>
+       
+
+    </div>
+    </div>
+  
+</body>
+</html>

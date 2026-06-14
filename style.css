@@ -1,0 +1,21 @@
+/* type of selector 
+-> id 
+2.class
+-> elements 
+-> universal */
+
+p{ 
+    color: blue;
+}
+h1{
+    color: red;
+}
+.first{
+    color: green;
+}
+#btn{
+    color: blue;
+}
+.btnclass{
+    color:darkblue;
+}
